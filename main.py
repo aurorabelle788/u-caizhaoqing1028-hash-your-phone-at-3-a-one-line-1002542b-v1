@@ -14,17 +14,32 @@ phone-voice detail / instant clarity, avoiding generic dying cliches):
     a concrete consequence that can land as the final twist.
 The winning shape is therefore: state the trade-off, let the reader
 supply the owner's bad choice, then pay it off in the last phrase.
+
+Fix-session revision (scored twist/freshness/clarity/voice):
+  - alarm/noon original: 7/6/10/9 -- clear, but the noon payoff is
+    the predictable one, so it loses on twist and freshness.
+  - screenshots die with me / group-chat secrets: 8/9/9/8, fresh
+    but "secrets to the grave" is a stock phrase.
+  - taking screenshots, passwords and "that folder": 9/8/8/7.
+  - last alarm so someone finds the body: 8/7/9/8.
+  - flashlight on to watch me die in HD: 7/7/9/9.
+  - ride home versus filming karaoke for evidence: 9/8/9/8. It
+    keeps the proven trade-off shape but swaps the worn alarm/video
+    scene for a specific night-out dilemma only a phone faces --
+    rescue the owner or keep recording -- and "evidence" reframes
+    the filming as blackmail in the final word. Adopted.
 """
 
 import os
 import sys
 
-# Final wording after the timing pass: the provisional draft spelled
-# out "enough battery left" and "I will", which slowed the setup and
-# softened the payoff. Cutting both, and pausing on an em dash before
-# "we both know", lets "noon" land as the last word with nothing
-# after it. 86 characters, so the line breathes under the cap.
-LINE = "At 3%, I can wake you at 7 or play one more video — we both know I'll see you at noon."
+# Final wording after the fix-session timing pass: "get you a ride
+# home" states the rescue option in five plain words, "keep filming"
+# implies the recording is already running (and already damning),
+# and nothing follows "evidence", so the blackmail reframe is the
+# last thing the reader hears. 75 characters, so the line breathes
+# well under the 140 cap and never feels crammed.
+LINE = "At 3%, I can get you a ride home or keep filming your karaoke for evidence."
 
 MAX_CHARS = 140
 OUTPUT_PATH = "/output/entry.txt"
